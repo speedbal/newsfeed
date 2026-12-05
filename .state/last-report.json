@@ -1,0 +1,195 @@
+{
+  "built": "2026-12-05T10:38:06Z",
+  "feeds": [
+    {
+      "name": "404 Media",
+      "status": "not_modified",
+      "error": ""
+    },
+    {
+      "name": "Andrej Karpathy",
+      "status": "not_modified",
+      "error": ""
+    },
+    {
+      "name": "Anthropic News",
+      "status": "not_modified",
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "status": "not_modified",
+      "error": ""
+    },
+    {
+      "name": "Bitcoin Magazine",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "Blockworks",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "Chainalysis",
+      "status": "not_modified",
+      "error": ""
+    },
+    {
+      "name": "Citation Needed",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "CoinDesk",
+      "status": "error",
+      "error": "HTTP 429"
+    },
+    {
+      "name": "DL News",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "Decrypt",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "Ethereum Foundation",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "Google AI",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "Google DeepMind",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "Hacker News",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "Hugging Face",
+      "status": "not_modified",
+      "error": ""
+    },
+    {
+      "name": "Import AI",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "Interconnects",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "Latent Space",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "Lobsters",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "MIT Technology Review",
+      "status": "not_modified",
+      "error": ""
+    },
+    {
+      "name": "One Useful Thing",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "OpenAI News",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "Platformer",
+      "status": "not_modified",
+      "error": ""
+    },
+    {
+      "name": "Polymarket",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "Protos",
+      "status": "not_modified",
+      "error": ""
+    },
+    {
+      "name": "Simon Willison",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "TechCrunch",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "Techmeme",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "The Block",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "The Register",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "The Verge",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "name": "Unchained",
+      "status": "not_modified",
+      "error": ""
+    },
+    {
+      "name": "Vitalik Buterin",
+      "status": "not_modified",
+      "error": ""
+    },
+    {
+      "name": "Web3 is Going Great",
+      "status": "ok",
+      "error": ""
+    }
+  ],
+  "extract": {
+    "attempted": 55,
+    "ok": 14,
+    "empty": 1,
+    "error": 40,
+    "cached": 610
+  },
+  "x": {
+    "status": "error",
+    "requests": 1,
+    "new": 0,
+    "error": "HTTP 402: {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "since_id": "2121653493836730704"
+  },
+  "displayed": 500
+}
